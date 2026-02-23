@@ -1,0 +1,26 @@
+Hey team,
+
+We asked our CTO advisor to review the proposals and prepare to interview each team. His feedback was that while our team has been somewhat prescriptive in terms of which technologies we would like to use on the platform, we believe it is better for your team to recommend tools, languages and processes you are familiar with and why you think they would be a good fit. 
+
+Please don't do too much written work on this (ie don't need paragraphs, bullet points are fine) as we'll ask for the team to run a final presentation and QA session with our CTO advisor.
+
+The thing to remember here is that there aren't any right or wrong answers. What we're looking for is technical expertise, a perspective based on your experiences and alignment on our goals and the strategies we'll take to hit them.  
+
+Please let us know when a good time to meet with the technical / project lead, FE lead and BE lead will be to setup for the interview. Afternoon and Evening PST is preferred for us. 
+
+System Architecture & Design: We need to understand the proposed blueprint of the platform. This should include:
+
+Architecture Diagram: A visual representation of the system components, showing how they interact.
+Data Flow & Management: An explanation of how data will be ingested, stored, processed, and secured. Please include your database choice and justification.
+Scalability Plan: How the system is designed to handle future growth in users or data volume.
+Technology Stack & Frameworks: Be specific about the technologies you plan to use and why they are the right choice for this project. This includes:
+Languages & Frameworks: The programming languages for both front-end and back-end development.
+Cloud Services: Your chosen cloud provider (e.g., AWS, GCP, Azure) and a summary of the services you will utilize (e.g., specific compute, storage, or managed services).
+CI/CD & DevOps Tools: The tools you'll use for continuous integration, continuous delivery, and other DevOps practices.
+Security & Compliance: Your approach to building a secure and reliable platform. Please detail:
+Authentication & Authorization: How you will manage user access and permissions.
+Data Encryption: Plans for encrypting data both at rest and in transit.
+Security Audits: How you will handle security vulnerabilities and regular audits.
+Development & Testing Methodologies: We want to understand your process for building and maintaining the platform. Please provide information on:
+Automated Testing: A high-level overview of your testing strategy, including unit, integration, and end-to-end testing.
+Deployment Strategy: Your plan for deploying code to different environments (e.g., staging, production) and managing releases

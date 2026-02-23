@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/wp-content/uploads/brochure/Understand_Salah_Brochure.pdf",
+      "destination": "/understand_salah_brochure_v2.pdf",
+      "permanent": true
+    }
+  ]
+}
